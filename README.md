@@ -13,6 +13,7 @@
 
 Member:
 - CNCF Opentelemetry
+- Apollo Config
   
 Commiter:
 - Alibaba Nacos
