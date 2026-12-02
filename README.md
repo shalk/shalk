@@ -1,6 +1,6 @@
 # Hi, I’m Shalk
 
-I build infrastructure for Java services, from RPC and service discovery to load balancing and observability.
+I build backend infrastructure, focusing on RPC, service discovery, load balancing, and observability.
 
 ## Open source
 
